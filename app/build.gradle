@@ -1,0 +1,7 @@
+plugins { id 'com.android.application' }
+android {
+  namespace 'com.talha.welcome'
+  compileSdk 34
+  defaultConfig { applicationId 'com.talha.welcome'; minSdk 21; targetSdk 28; versionCode 4; versionName '1.3' }
+  compileOptions { sourceCompatibility JavaVersion.VERSION_1_8; targetCompatibility JavaVersion.VERSION_1_8 }
+}
